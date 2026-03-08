@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+    <head>
+        <title> {{title}} </title>
+        <link rel = 'stylesheet' href = '{{url_for(".static", filename="style.css")}}' type = 'text/css'>
+    </head>
+    <body>
+        <div class = 'header'>
+          {% for link in menu %}
+            <a href = '{{link["url"]}}' class = 'link_header'> {{link['name']}} </a>
+          {% endfor %}
+        </div>
+        {% block content %}
+
+        {% endblock %}
+    </body>
+</html>

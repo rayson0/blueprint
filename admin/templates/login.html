@@ -1,0 +1,16 @@
+{% extends 'index.html' %}
+
+{% block content %}
+  <form action = '' method = 'post' id = 'login_form'>
+    {{form.hidden_tag()}}
+    {% for field in form %}
+      {% if field != 'submit' %}
+        {% if form.login.errors %}
+          {% for error in form.field.errors %}
+            <div class = 'errors'>
+              <p> {{error}} </p>
+            </div>
+          {% endfor %}
+    {% endfor %}
+  </form>
+{% endblock %}

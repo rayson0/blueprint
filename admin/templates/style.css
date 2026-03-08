@@ -1,0 +1,18 @@
+.header {
+  height: 15%;
+  position: fixed;
+  display: flex;
+  background: black;
+}
+.link_header {
+  margin: 0 2em;
+  color: white;
+}
+#login_form {
+  padding: 1em 2em;
+  border: 2px solid black;
+}
+.errors {
+  color: red;
+  text-decoration: underline;
+}

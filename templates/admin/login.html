@@ -1,0 +1,21 @@
+{% extends 'admin/index.html' %}
+
+{% block content %}
+  <form action = '' method = 'post' id = 'login_form'>
+    {{form.hidden_tag()}}
+    {% for field in form if field.name not in ('submit', 'csrf_token') %}
+    <div class = line_in_form'>
+      {{field.label()}}
+      {{field()}}
+      {% if field.errors %}
+        {% for error in field.errors %}
+          <div class = 'errors'>
+            <p> {{error}} </p>
+          </div>
+        {% endfor %}
+      {% endif %}
+    </div>
+    {% endfor %}
+    {{form.submit()}}
+  </form>
+{% endblock %}
